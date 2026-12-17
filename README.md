@@ -1,5 +1,7 @@
 # quevu-forward
 
+Sends a log to a program on another machine, and keeps on disk what could not be sent yet.
+
 A proxy between queues for [quevu](https://github.com/pablo-botella/quevu):
 it attends a queue here and delivers it to a hub somewhere else. For
 instance, the log of programming errors of an application, forwarded to a
